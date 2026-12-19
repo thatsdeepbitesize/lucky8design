@@ -1,0 +1,1272 @@
+{
+  "source": "https://www.lucky8vapes.com/",
+  "scrapedAt": "2026-12-19T19:43:11.293Z",
+  "brand": {
+    "name": "Lucky 8 Vapes",
+    "logo": "/brand/lucky8-logo.png",
+    "remoteLogo": "https://dhgf5mcbrms62.cloudfront.net/140217531/global/eKXyyIF-180x180.png"
+  },
+  "categories": [
+    {
+      "id": "disposables",
+      "name": "Disposables",
+      "sourceUrl": "https://www.lucky8vapes.com/products/disposable-pod-systems",
+      "productCount": 10,
+      "listingCount": 13
+    },
+    {
+      "id": "nic-salt",
+      "name": "Nic Salt",
+      "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-e-juice",
+      "productCount": 8,
+      "listingCount": 13
+    },
+    {
+      "id": "freebase",
+      "name": "Freebase",
+      "sourceUrl": "https://www.lucky8vapes.com/products/freebase-e-juice",
+      "productCount": 9,
+      "listingCount": 13
+    },
+    {
+      "id": "vape-pods",
+      "name": "Vape Pods",
+      "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods",
+      "productCount": 4,
+      "listingCount": 13
+    }
+  ],
+  "stats": {
+    "listings": 52,
+    "parentProducts": 31,
+    "imagesDownloaded": 48,
+    "durationSec": 76.7,
+    "warnings": 56
+  },
+  "products": [
+    {
+      "id": "disposables-allo-ultra-25k",
+      "category": "disposables",
+      "name": "ALLO Ultra 25K",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 32.99,
+        "max": 32.99
+      },
+      "image": "/products/disposables/allo-ultra-25k--blue-raspberry.jpg",
+      "description": "Blue Raspberry Ice by Allo Ultra 25K is a disposable pod system designed for adult users. It offers one disctinct flavor: Blue Raspberry. The product is intended for individuals seeking an alternative method of consumption within the parameters set for adult use.",
+      "flavors": [
+        {
+          "name": "Blue Raspberry",
+          "slug": "blue-raspberry",
+          "title": "ALLO Ultra 25K - Blue Raspberry",
+          "size": null,
+          "pack": null,
+          "price": 32.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "8721-DAU2BR-20M-DIS - Base",
+          "image": "/products/disposables/allo-ultra-25k--blue-raspberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-allo-ultra-25k-blue-raspberry",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548002/6088166012.jpg"
+        },
+        {
+          "name": "Grape Ice",
+          "slug": "grape-ice",
+          "title": "ALLO Ultra 25K - Grape Ice",
+          "size": null,
+          "pack": null,
+          "price": 32.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "8724-DAU2GI-20M-DIS - Base",
+          "image": "/products/disposables/allo-ultra-25k--grape-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-allo-ultra-25k-grape-ice",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548004/6088160100.jpg"
+        }
+      ]
+    },
+    {
+      "id": "disposables-allo-ultra-500",
+      "category": "disposables",
+      "name": "ALLO Ultra 500",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 14.99,
+        "max": 14.99
+      },
+      "image": "/products/disposables/allo-ultra-500--blue-raspberry.jpg",
+      "description": "Blue Raspberry by ALLO Ultra 500 is a disposable pod system designed for adult users. It features a flavor profile of blue raspberry and comes in a 2mL capacity. The product is intended for single use and is part of a larger range of disposable vaping options.",
+      "flavors": [
+        {
+          "name": "Blue Raspberry",
+          "slug": "blue-raspberry",
+          "title": "ALLO Ultra 500 - Blue Raspberry",
+          "size": null,
+          "pack": null,
+          "price": 14.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "4433-DAU5BR-20M-DIS - Base",
+          "image": "/products/disposables/allo-ultra-500--blue-raspberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-allo-ultra-500-blue-raspberry",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536352/6087918835.jpg"
+        },
+        {
+          "name": "Classic Tobacco",
+          "slug": "classic-tobacco",
+          "title": "ALLO Ultra 500 - Classic Tobacco",
+          "size": null,
+          "pack": null,
+          "price": 14.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5671-DAU5CT-20M-DIS - Base",
+          "image": "/products/disposables/allo-ultra-500--classic-tobacco.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-allo-ultra-500-classic-tobacco",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543473/6087966483.jpg"
+        }
+      ]
+    },
+    {
+      "id": "disposables-beco-holo",
+      "category": "disposables",
+      "name": "Beco Holo",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 34.99,
+        "max": 34.99
+      },
+      "image": null,
+      "description": "Cherry Straw Raspberry by Beco Holo is a disposable pod system designed for adult users. It offers a combination of cherry, strawberry, and raspberry flavors in its formulation. The device is intended for single-use and provides a straightforward vaping experience.",
+      "flavors": [
+        {
+          "name": "Cherry Straw Raspberry",
+          "slug": "cherry-straw-raspberry",
+          "title": "Beco Holo - Cherry Straw Raspberry",
+          "size": null,
+          "pack": null,
+          "price": 34.99,
+          "compareAtPrice": null,
+          "inStock": false,
+          "sku": "7385-DBCSR-20M-DIS - Base",
+          "image": null,
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-beco-holo-cherry-straw-raspberry",
+          "remoteImage": "https://www.lucky8vapes.com/products/disposables-beco-holo-cherry-straw-raspberry"
+        }
+      ]
+    },
+    {
+      "id": "disposables-beco-holo-hybrid",
+      "category": "disposables",
+      "name": "Beco Holo Hybrid",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 34.99,
+        "max": 34.99
+      },
+      "image": "/products/disposables/beco-holo-hybrid--strawberry-ice.png",
+      "description": "Strawberry Ice by Beco Holo Hybrid is a disposable pod system designed for adult users. It features a flavor profile of strawberry and mint. This product is intended exclusively for adult use and is not suitable for minors. It should be used responsibly and in accordance with all applicable regulati",
+      "flavors": [
+        {
+          "name": "Strawberry Ice",
+          "slug": "strawberry-ice",
+          "title": "Beco Holo Hybrid - Strawberry Ice",
+          "size": null,
+          "pack": null,
+          "price": 34.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "10333-DBHHSS-20M-DIS - Base",
+          "image": "/products/disposables/beco-holo-hybrid--strawberry-ice.png",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-beco-holo-hybrid-strawberry-ice",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855547849/6088213555.png"
+        }
+      ]
+    },
+    {
+      "id": "disposables-beco-slim",
+      "category": "disposables",
+      "name": "Beco Slim",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 19.99,
+        "max": 19.99
+      },
+      "image": null,
+      "description": "For the protection of youth, please note that the Government of Canada restricts certain flavor descriptions, resulting in some flavors being labeled as 'HIDDEN.' For more information, you can reach out through the live chat feature. Mung Bean Ice by Beco Slim is a disposable pod system intended sol",
+      "flavors": [
+        {
+          "name": "Mung Bean Ice",
+          "slug": "mung-bean-ice",
+          "title": "Beco Slim - Mung Bean Ice",
+          "size": null,
+          "pack": null,
+          "price": 19.99,
+          "compareAtPrice": null,
+          "inStock": false,
+          "sku": "10582-DBSHMBI-20M-DIS - Base",
+          "image": null,
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-beco-slim-mung-bean-ice",
+          "remoteImage": "https://www.lucky8vapes.com/products/disposables-beco-slim-mung-bean-ice"
+        },
+        {
+          "name": "Strawberry Mango",
+          "slug": "strawberry-mango",
+          "title": "Beco Slim - Strawberry Mango",
+          "size": null,
+          "pack": null,
+          "price": 19.99,
+          "compareAtPrice": null,
+          "inStock": false,
+          "sku": "8631-DBSSM-20M-DIS - Base",
+          "image": null,
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-beco-slim-strawberry-mango",
+          "remoteImage": "https://www.lucky8vapes.com/products/disposables-beco-slim-strawberry-mango"
+        }
+      ]
+    },
+    {
+      "id": "disposables-dojo-purex-60k",
+      "category": "disposables",
+      "name": "Dojo PUREX 60k",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 39.99,
+        "max": 39.99
+      },
+      "image": "/products/disposables/dojo-purex-60k--blue-razz-ice.jpg",
+      "description": "Blue Razz Ice by Dojo PUREX 60k is a disposable pod system designed for adult users. It offers a combination of flavors, specifically blue raspberry, and mint, providing a straightforward vaping experience. The product is intended for single-use convenience, allowing users to easily enjoy the flavor",
+      "flavors": [
+        {
+          "name": "Blue Razz Ice",
+          "slug": "blue-razz-ice",
+          "title": "Dojo PUREX 60k - Blue Razz Ice",
+          "size": null,
+          "pack": null,
+          "price": 39.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "21579-DDP6BRI - Base",
+          "image": "/products/disposables/dojo-purex-60k--blue-razz-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-dojo-purex-60k-blue-razz-ice",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548218/6088269070.jpg"
+        }
+      ]
+    },
+    {
+      "id": "disposables-elfbar-bc10000",
+      "category": "disposables",
+      "name": "Elfbar BC10000",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 29.99,
+        "max": 29.99
+      },
+      "image": "/products/disposables/elfbar-bc10000--blue-razz-ice.jpg",
+      "description": "Blue Razz Ice by Elfbar BC10000 is a disposable pod system designed for adult users. It features a flavor profile combining blue raspberry and mint. This product is intended exclusively for adult use and is not suitable for minors. It should be used responsibly and in accordance with all applicable ",
+      "flavors": [
+        {
+          "name": "Blue Razz Ice",
+          "slug": "blue-razz-ice",
+          "title": "Elfbar BC10000 - Blue Razz Ice",
+          "size": null,
+          "pack": null,
+          "price": 29.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "10018-DEBBBRI-20M-DIS - Base",
+          "image": "/products/disposables/elfbar-bc10000--blue-razz-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-elfbar-bc10000-blue-razz-ice",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548057/6088193531.jpg"
+        }
+      ]
+    },
+    {
+      "id": "disposables-elfbar-prime-1800",
+      "category": "disposables",
+      "name": "Elfbar Prime 1800",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 15.99,
+        "max": 15.99
+      },
+      "image": "/products/disposables/elfbar-prime-1800--blueberry-sour-raspberry.jpg",
+      "description": "Blueberry Sour Raspberry by ELF Bar Prime 1800 is a disposable pod system that delivers two distinct flavors: blueberry and raspberry. Designed for single use, this product is intended for adult users. It provides a convenient option for those looking to experience these fruit flavors in a portable ",
+      "flavors": [
+        {
+          "name": "Blueberry Sour Raspberry",
+          "slug": "blueberry-sour-raspberry",
+          "title": "Elfbar Prime 1800 - Blueberry Sour Raspberry",
+          "size": null,
+          "pack": null,
+          "price": 15.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "7864-DEBP1BSR-20M-DIS - Base",
+          "image": "/products/disposables/elfbar-prime-1800--blueberry-sour-raspberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-elfbar-prime-1800-blueberry-sour-raspberry",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855546499/6088091078.jpg"
+        }
+      ]
+    },
+    {
+      "id": "disposables-flavour-beast-beast-mode-max-3",
+      "category": "disposables",
+      "name": "Flavour Beast Beast Mode Max 3",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 36.99,
+        "max": 36.99
+      },
+      "image": "/products/disposables/flavour-beast-beast-mode-max-3--bomb-blue-razz.jpg",
+      "description": "Bomb Blue Razz by Flavour Beast Beast Mode Max 3 is a disposable pod system designed for adult users. It features a flavor profile of blue raspberry and mint. This product is intended exclusively for adult use and is not suitable for minors. It should be used responsibly and in accordance with all a",
+      "flavors": [
+        {
+          "name": "Bomb Blue Razz",
+          "slug": "bomb-blue-razz",
+          "title": "Flavour Beast Beast Mode Max 3 - Bomb Blue Razz",
+          "size": null,
+          "pack": null,
+          "price": 36.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "21439-DFBBMM3BBR-20M-DIS - Base",
+          "image": "/products/disposables/flavour-beast-beast-mode-max-3--bomb-blue-razz.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-flavour-beast-beast-mode-max-3-bomb-blue-razz",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548197/6088251628.jpg"
+        }
+      ]
+    },
+    {
+      "id": "disposables-flavour-beast-hydra",
+      "category": "disposables",
+      "name": "Flavour Beast HYDRA",
+      "size": null,
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 33.97,
+        "max": 33.97
+      },
+      "image": "/products/disposables/flavour-beast-hydra--blazin-banana-blackberry-ice.jpg",
+      "description": "Flavour Beast HYDRA - Blazin Banana Blackberry Ice is a disposable pod system designed for adult users. It features a flavor profile combining banana and blackberry. This product is intended exclusively for adult use and is not suitable for minors. It should be used responsibly and in accordance wit",
+      "flavors": [
+        {
+          "name": "Blazin Banana Blackberry Ice",
+          "slug": "blazin-banana-blackberry-ice",
+          "title": "Flavour Beast HYDRA - Blazin Banana Blackberry Ice",
+          "size": null,
+          "pack": null,
+          "price": 33.97,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "8578-DFBHBBB-20M-DIS - Base",
+          "image": "/products/disposables/flavour-beast-hydra--blazin-banana-blackberry-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/disposables-flavour-beast-hydra-blazin-banana-blackberry-ice",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855547103/6088127699.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-12-monkeys-salt",
+      "category": "nic-salt",
+      "name": "12 Monkeys Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/12-monkeys-salt--jungle-secrets.jpg",
+      "description": "Jungle Secrets by 12 Monkeys Salt is a nic salt e-juice that combines the flavors of mango and lychee. This product is available in a 30mL bottle and is intended for adult users. It offers a blend that may appeal to those looking for a specific fruit experience in their vaping choices.",
+      "flavors": [
+        {
+          "name": "Jungle Secrets",
+          "slug": "jungle-secrets",
+          "title": "12 Monkeys Salt - Jungle Secrets 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3668-NS1MSJSN3-10M-NIC - Base",
+          "image": "/products/nic-salt/12-monkeys-salt--jungle-secrets.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-12-monkeys-salt-jungle-secrets-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544064/6087892104.jpg"
+        },
+        {
+          "name": "Kanzi",
+          "slug": "kanzi",
+          "title": "12 Monkeys Salt - Kanzi 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3333-NS1MSKN3-10M-NIC - Base",
+          "image": "/products/nic-salt/12-monkeys-salt--kanzi.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-12-monkeys-salt-kanzi-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536280/6087818498.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-abt-salt",
+      "category": "nic-salt",
+      "name": "ABT Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/abt-salt--strawberry-kiwi.jpg",
+      "description": "Strawberry Kiwi by ABT Salt is a nic salt e-juice that combines the flavors of strawberry, kiwi, and mint. It is packaged in a 30mL bottle and is intended for adult users. The product is designed for those who prefer a fruit and mint flavor profile in their vaping experience.",
+      "flavors": [
+        {
+          "name": "Strawberry Kiwi",
+          "slug": "strawberry-kiwi",
+          "title": "ABT Salt - Strawberry Kiwi 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "10621-NSASSK3-20M-NIC - Base",
+          "image": "/products/nic-salt/abt-salt--strawberry-kiwi.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-abt-salt-strawberry-kiwi-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855547904/6088229635.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-all-day-vapor",
+      "category": "nic-salt",
+      "name": "All Day Vapor",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/all-day-vapor--blitz.jpg",
+      "description": "Blitz by All Day Vapor Salt is a nic salt e-juice that offers a flavor profile centered around watermelon. It is packaged in a 30mL bottle and is intended for adult users.",
+      "flavors": [
+        {
+          "name": "Blitz",
+          "slug": "blitz",
+          "title": "All Day Vapor - Blitz 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3255-NSADVBN3-10M-NIC - Base",
+          "image": "/products/nic-salt/all-day-vapor--blitz.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-all-day-vapor-blitz-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544018/6087873511.jpg"
+        },
+        {
+          "name": "Haka Punch",
+          "slug": "haka-punch",
+          "title": "All Day Vapor - Haka Punch 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3307-NSADVHPN3-10M-NIC - Base",
+          "image": "/products/nic-salt/all-day-vapor--haka-punch.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-all-day-vapor-haka-punch-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543289/6087818486.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-allo-salt",
+      "category": "nic-salt",
+      "name": "ALLO Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/allo-salt--fuji-apple-ice.jpg",
+      "description": "Fuji Apple Ice by ALLO Salt is a nic salt e-juice that combines the flavors of apple and mint. It is packaged in a 30mL bottle and is designed for adult users. The product offers a blend of distinct taste elements suitable for those who prefer nicotine salts in their vaping experience.",
+      "flavors": [
+        {
+          "name": "Fuji Apple Ice",
+          "slug": "fuji-apple-ice",
+          "title": "ALLO Salt - Fuji Apple Ice 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "6588-NSASFAI3-20M-NIC - Base",
+          "image": "/products/nic-salt/allo-salt--fuji-apple-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-allo-salt-fuji-apple-ice-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855546538/6088009139.jpg"
+        },
+        {
+          "name": "Grape Ice",
+          "slug": "grape-ice",
+          "title": "ALLO Salt - Grape Ice 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "6589-NSASGI3-20M-NIC - Base",
+          "image": "/products/nic-salt/allo-salt--grape-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-allo-salt-grape-ice-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855546051/6088007410.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-apple-drop-ice-salt",
+      "category": "nic-salt",
+      "name": "Apple Drop Ice Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/apple-drop-ice-salt--double-apple.jpg",
+      "description": "Double Apple by Apple Drop Ice Salt is a nic salt e-juice that combines the flavors of apple and mint. It is available in a 30mL bottle and is intended for adult users only. This product is designed for those who utilize e-cigarettes or vaping devices.",
+      "flavors": [
+        {
+          "name": "Double Apple",
+          "slug": "double-apple",
+          "title": "Apple Drop Ice Salt - Double Apple 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5306-NSADISDAN3-12M-NIC - Base",
+          "image": "/products/nic-salt/apple-drop-ice-salt--double-apple.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-apple-drop-ice-salt-double-apple-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536433/6087949616.jpg"
+        },
+        {
+          "name": "Cranberry",
+          "slug": "cranberry",
+          "title": "Apple Drop Ice Salt - Cranberry 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5304-NSADISCN3-12M-NIC - Base",
+          "image": "/products/nic-salt/apple-drop-ice-salt--cranberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-apple-drop-ice-salt-cranberry-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544177/6087946180.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-apple-drop-salt",
+      "category": "nic-salt",
+      "name": "Apple Drop Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/apple-drop-salt--double-apple.jpg",
+      "description": "Double Apple by Apple Drop Salt is a nic salt e-juice that includes the flavor of apple. It is packaged in a 30mL e-juice bottle and is intended for use by adult users only.",
+      "flavors": [
+        {
+          "name": "Double Apple",
+          "slug": "double-apple",
+          "title": "Apple Drop Salt - Double Apple 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "4965-NSADSDAN3-12M-NIC - Base",
+          "image": "/products/nic-salt/apple-drop-salt--double-apple.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-apple-drop-salt-double-apple-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536397/6087932231.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-berry-drop-ice-salt",
+      "category": "nic-salt",
+      "name": "Berry Drop Ice Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.97,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/berry-drop-ice-salt--lime.jpg",
+      "description": "Lime by Berry Drop Ice Salt is a nicotine salt e-juice available in a 30mL bottle. It combines the flavors of blue raspberry, lime, and mint, providing a unique vaping experience. This product is intended for adult users and is designed for those who prefer nicotine salt formulations.",
+      "flavors": [
+        {
+          "name": "Lime",
+          "slug": "lime",
+          "title": "Berry Drop Ice Salt - Lime 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.97,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "6066-NSBDISLN3-12M-NIC - Base",
+          "image": "/products/nic-salt/berry-drop-ice-salt--lime.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-berry-drop-ice-salt-lime-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544229/6087973647.jpg"
+        },
+        {
+          "name": "Raspberry",
+          "slug": "raspberry",
+          "title": "Berry Drop Ice Salt - Raspberry 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "6078-NSBDISRN3-12M-NIC - Base",
+          "image": "/products/nic-salt/berry-drop-ice-salt--raspberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-berry-drop-ice-salt-raspberry-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543480/6087973150.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nic-salt-berry-drop-salt",
+      "category": "nic-salt",
+      "name": "Berry Drop Salt",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 25.99,
+        "max": 25.99
+      },
+      "image": "/products/nic-salt/berry-drop-salt--grape.jpg",
+      "description": "Grape by Berry Drop Salt is a nic salt e-juice that combines the flavors of blue raspberry and grape. It is available in a 30mL bottle and is intended for adult users only.",
+      "flavors": [
+        {
+          "name": "Grape",
+          "slug": "grape",
+          "title": "Berry Drop Salt - Grape 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 25.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3640-NSBDSGN3-12M-NIC - Base",
+          "image": "/products/nic-salt/berry-drop-salt--grape.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/nic-salt-berry-drop-salt-grape-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544062/6087895764.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-12-monkeys",
+      "category": "freebase",
+      "name": "12 Monkeys",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.47,
+        "max": 20.47
+      },
+      "image": "/products/freebase/12-monkeys--kanzi-iced.jpg",
+      "description": "Kanzi Iced by 12 Monkeys is a freebase e-juice that combines the flavors of strawberry, kiwi, watermelon, and mint. It is packaged in a 30mL bottle and is intended for adult users.",
+      "flavors": [
+        {
+          "name": "Kanzi Iced",
+          "slug": "kanzi-iced",
+          "title": "12 Monkeys - Kanzi Iced 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.47,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3903-F1MKI3-3MG-EJ - Base",
+          "image": "/products/freebase/12-monkeys--kanzi-iced.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-12-monkeys-kanzi-iced-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544077/6087892200.jpg"
+        },
+        {
+          "name": "Matata",
+          "slug": "matata",
+          "title": "12 Monkeys - Matata 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.47,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "4676-F1MM3-3MG-EJ - Base",
+          "image": "/products/freebase/12-monkeys--matata.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-12-monkeys-matata-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544128/6087922427.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-apple-drop",
+      "category": "freebase",
+      "name": "Apple Drop",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.47,
+        "max": 20.5
+      },
+      "image": "/products/freebase/apple-drop--cranberry.jpg",
+      "description": "Cranberry by Apple Drop is a freebase e-juice that combines the flavors of apple and cranberry. It is available in a 30mL bottle and is intended for adult users. This product is designed for use with electronic vaping devices.",
+      "flavors": [
+        {
+          "name": "Cranberry",
+          "slug": "cranberry",
+          "title": "Apple Drop - Cranberry 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.47,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5158-FADC3-01-EJ - Base",
+          "image": "/products/freebase/apple-drop--cranberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-apple-drop-cranberry-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536414/6087946072.jpg"
+        },
+        {
+          "name": "Double Apple",
+          "slug": "double-apple",
+          "title": "Apple Drop - Double Apple 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "4961-FADDA3-01-EJ - Base",
+          "image": "/products/freebase/apple-drop--double-apple.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-apple-drop-double-apple-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543408/6087946048.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-apple-drop-ice",
+      "category": "freebase",
+      "name": "Apple Drop Ice",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.5,
+        "max": 20.5
+      },
+      "image": "/products/freebase/apple-drop-ice--double-apple.jpg",
+      "description": "Double Apple by Apple Drop Ice is a freebase e-juice that combines the flavors of apple and mint. It is available in a 30mL e-juice bottle and is intended for adult users only.",
+      "flavors": [
+        {
+          "name": "Double Apple",
+          "slug": "double-apple",
+          "title": "Apple Drop Ice - Double Apple 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5284-FADIDA3-01-EJ - Base",
+          "image": "/products/freebase/apple-drop-ice--double-apple.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-apple-drop-ice-double-apple-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543433/6087946120.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-banana-bang",
+      "category": "freebase",
+      "name": "Banana Bang",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.47,
+        "max": 20.47
+      },
+      "image": "/products/freebase/banana-bang--peach-mango.jpg",
+      "description": "Peach Mango by Banana Bang is a freebase e-juice that combines the flavors of banana, peach, and mango. It is packaged in a 30mL bottle and is intended for adult users. The product is designed for those who prefer a blend of these specific fruit flavors in their vaping experience.",
+      "flavors": [
+        {
+          "name": "Peach Mango",
+          "slug": "peach-mango",
+          "title": "Banana Bang - Peach Mango 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.47,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "7918-FBBPM3-03M-FRE - Base",
+          "image": "/products/freebase/banana-bang--peach-mango.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-banana-bang-peach-mango-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855547018/6088117329.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-berry-drop",
+      "category": "freebase",
+      "name": "Berry Drop",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.5,
+        "max": 20.5
+      },
+      "image": "/products/freebase/berry-drop--cactus.jpg",
+      "description": "Cactus by Berry Drop is a freebase e-juice available in a 30mL bottle, designed for adult users. It combines the flavors of blue raspberry and cactus, offering a unique vaping experience. The product is intended for those who are familiar with e-liquids and their usage.",
+      "flavors": [
+        {
+          "name": "Cactus",
+          "slug": "cactus",
+          "title": "Berry Drop - Cactus 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3802-FBDC3-01-EJ - Base",
+          "image": "/products/freebase/berry-drop--cactus.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-berry-drop-cactus-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536313/6087892164.jpg"
+        },
+        {
+          "name": "Lime",
+          "slug": "lime",
+          "title": "Berry Drop - Lime 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3783-FBDL3-01-EJ - Base",
+          "image": "/products/freebase/berry-drop--lime.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-berry-drop-lime-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543328/6087892122.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-berry-drop-ice",
+      "category": "freebase",
+      "name": "Berry Drop Ice",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.5,
+        "max": 20.5
+      },
+      "image": "/products/freebase/berry-drop-ice--cactus.jpg",
+      "description": "Cactus by Berry Drop Ice is a freebase e-juice that combines the flavors of blue raspberry, cactus, and mint. It is available in a 30mL bottle and is intended for use by adult users only.",
+      "flavors": [
+        {
+          "name": "Cactus",
+          "slug": "cactus",
+          "title": "Berry Drop Ice - Cactus 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "8020-FBDIC3-01-FRE - Base",
+          "image": "/products/freebase/berry-drop-ice--cactus.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-berry-drop-ice-cactus-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855920309/6089827077.jpg"
+        },
+        {
+          "name": "Grape",
+          "slug": "grape",
+          "title": "Berry Drop Ice - Grape 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5911-FBDIG3-01-EJ - Base",
+          "image": "/products/freebase/berry-drop-ice--grape.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-berry-drop-ice-grape-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536472/6087973043.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-cloud-remedy",
+      "category": "freebase",
+      "name": "Cloud Remedy",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.5,
+        "max": 20.5
+      },
+      "image": "/products/freebase/cloud-remedy--chupatits.jpg",
+      "description": "For the protection of youth, it is important to note that the Government of Canada has imposed restrictions on certain flavor descriptions, resulting in some flavors being labeled as 'HIDDEN.' For further information, please utilize the live chat feature. Chupatits by Cloud Remedy is a freebase e-ju",
+      "flavors": [
+        {
+          "name": "Chupatits",
+          "slug": "chupatits",
+          "title": "Cloud Remedy - Chupatits 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3992-FCRC3-3MG-EJ - Base",
+          "image": "/products/freebase/cloud-remedy--chupatits.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-cloud-remedy-chupatits-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543337/6087892224.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-clouds",
+      "category": "freebase",
+      "name": "Clouds",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.5,
+        "max": 20.5
+      },
+      "image": "/products/freebase/clouds--absolute-zero.jpg",
+      "description": "Absolute Zero by Clouds Juice Division is a freebase e-juice that offers a menthol flavor profile. It is packaged in a 30mL bottle and is intended for use by adult users only. The product is designed to be utilized with appropriate vaping devices.",
+      "flavors": [
+        {
+          "name": "Absolute Zero",
+          "slug": "absolute-zero",
+          "title": "Clouds - Absolute Zero 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3954-FCAZ3-01-EJ - Base",
+          "image": "/products/freebase/clouds--absolute-zero.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-clouds-absolute-zero-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544083/6087892728.jpg"
+        }
+      ]
+    },
+    {
+      "id": "freebase-exotics",
+      "category": "freebase",
+      "name": "Exotics",
+      "size": "30mL",
+      "pack": null,
+      "currency": "CAD",
+      "priceRange": {
+        "min": 20.5,
+        "max": 20.5
+      },
+      "image": "/products/freebase/exotics--smooth-canadian-tobacco.jpg",
+      "description": "Smooth Canadian Tobacco by Exotics is a freebase e-juice that offers a flavor profile centered around tobacco. It is packaged in a 30mL e-juice bottle and is intended exclusively for adult users.",
+      "flavors": [
+        {
+          "name": "Smooth Canadian Tobacco",
+          "slug": "smooth-canadian-tobacco",
+          "title": "Exotics - Smooth Canadian Tobacco 30mL",
+          "size": "30mL",
+          "pack": null,
+          "price": 20.5,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "3183-FESCT3-4MG-EJ - Base",
+          "image": "/products/freebase/exotics--smooth-canadian-tobacco.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/freebase-exotics-smooth-canadian-tobacco-30ml",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855544009/6087812220.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vape-pods-allo-sync",
+      "category": "vape-pods",
+      "name": "ALLO Sync",
+      "size": null,
+      "pack": "3pk",
+      "currency": "CAD",
+      "priceRange": {
+        "min": 13.97,
+        "max": 17.99
+      },
+      "image": "/products/vape-pods/allo-sync--banana-ice.jpg",
+      "description": "Banana Ice by ALLO Sync is a vape pod product that offers flavors of banana and mint. It includes three pods, each containing 2mL of liquid, and is intended for use by adult individuals only.",
+      "flavors": [
+        {
+          "name": "Banana Ice",
+          "slug": "banana-ice",
+          "title": "ALLO Sync - Banana Ice (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 17.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "4601-VPASBI-20M-VAP - Base",
+          "image": "/products/vape-pods/allo-sync--banana-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-allo-sync-banana-ice-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536369/6087912746.jpg"
+        },
+        {
+          "name": "Blue Raspberry",
+          "slug": "blue-raspberry",
+          "title": "ALLO Sync - Blue Raspberry (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 17.97,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": null,
+          "image": "/products/vape-pods/allo-sync--blue-raspberry.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-allo-sync-blue-raspberry-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855536367/6087912698.jpg"
+        },
+        {
+          "name": "Berry Blast",
+          "slug": "berry-blast",
+          "title": "ALLO Sync - Berry Blast (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 13.97,
+          "compareAtPrice": 17.99,
+          "inStock": true,
+          "sku": "4600-VPASBB-20M-VAP - Base",
+          "image": "/products/vape-pods/allo-sync--berry-blast.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-allo-sync-berry-blast-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543370/6087922403.jpg"
+        },
+        {
+          "name": "Flavourless",
+          "slug": "flavourless",
+          "title": "ALLO Sync - Flavourless (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 17.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "9927-VPASF3-20M-VAP - Base",
+          "image": "/products/vape-pods/allo-sync--flavourless.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-allo-sync-flavourless-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548035/6088169909.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vape-pods-flavour-beast",
+      "category": "vape-pods",
+      "name": "Flavour Beast",
+      "size": null,
+      "pack": "3pk",
+      "currency": "CAD",
+      "priceRange": {
+        "min": 17.97,
+        "max": 17.99
+      },
+      "image": "/products/vape-pods/flavour-beast--arctic-ice.jpg",
+      "description": "Arctic Ice by Flavour Beast is a vape pod product that offers a mint flavor. It is packaged in sets of three, with each pod containing 2mL of liquid. This product is intended for use by adult users and complies with regulations regarding vaping products in Canada.",
+      "flavors": [
+        {
+          "name": "Arctic Ice",
+          "slug": "arctic-ice",
+          "title": "Flavour Beast - Arctic Ice (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 17.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "6901-VPFBAI3-20M-VAP - Base",
+          "image": "/products/vape-pods/flavour-beast--arctic-ice.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-flavour-beast-arctic-ice-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855546096/6088021065.jpg"
+        },
+        {
+          "name": "Blazin' Banana Blackberry Iced",
+          "slug": "blazin-banana-blackberry-iced",
+          "title": "Flavour Beast - Blazin' Banana Blackberry Iced (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": null,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": null,
+          "image": null,
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-flavour-beast-blazin-banana-blackberry-iced-3pk",
+          "remoteImage": null
+        },
+        {
+          "name": "Bomb Blue Razz",
+          "slug": "bomb-blue-razz",
+          "title": "Flavour Beast - Bomb Blue Razz (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 17.97,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "5340-VPFBBBR-20M-VAP - Base",
+          "image": "/products/vape-pods/flavour-beast--bomb-blue-razz.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-flavour-beast-bomb-blue-razz-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855543440/6087953460.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vape-pods-level-x-g2-flavour-beast-pod-2-10ml",
+      "category": "vape-pods",
+      "name": "Level X G2 Flavour Beast Pod 2+10mL",
+      "size": null,
+      "pack": "1pk",
+      "currency": "CAD",
+      "priceRange": {
+        "min": 24.99,
+        "max": 24.99
+      },
+      "image": "/products/vape-pods/level-x-g2-flavour-beast-pod-2-10ml--bomb-blue-razz.jpg",
+      "description": "Bomb Blue Razz by Level X Flavour Beast G2 is a vaping product that includes flavors inspired by blue raspberry and mint. The product is packaged as a single pod containing 2mL +10mL container of liquid. It is intended solely for use by adult individuals.",
+      "flavors": [
+        {
+          "name": "Bomb Blue Razz",
+          "slug": "bomb-blue-razz",
+          "title": "Level X G2 Flavour Beast Pod 2+10mL - Bomb Blue Razz (1pk)",
+          "size": null,
+          "pack": "1pk",
+          "price": 24.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "10172-VPLXFBGP21BBR-20M-VAP - Base",
+          "image": "/products/vape-pods/level-x-g2-flavour-beast-pod-2-10ml--bomb-blue-razz.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-level-x-g2-flavour-beast-pod-2-10ml-bomb-blue-razz-1pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855547842/6088210529.jpg"
+        },
+        {
+          "name": "Gusto Green Apple",
+          "slug": "gusto-green-apple",
+          "title": "Level X G2 Flavour Beast Pod 2+10mL - Gusto Green Apple (1pk)",
+          "size": null,
+          "pack": "1pk",
+          "price": 24.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "10174-VPLXFBGP21GGA-20M-VAP - Base",
+          "image": "/products/vape-pods/level-x-g2-flavour-beast-pod-2-10ml--gusto-green-apple.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-level-x-g2-flavour-beast-pod-2-10ml-gusto-green-apple-1pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855553036/6088204387.jpg"
+        },
+        {
+          "name": "Extreme Mint Iced",
+          "slug": "extreme-mint-iced",
+          "title": "Level X G2 Flavour Beast Pod 2+10mL - Extreme Mint Iced (1pk)",
+          "size": null,
+          "pack": "1pk",
+          "price": 24.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": null,
+          "image": "/products/vape-pods/level-x-g2-flavour-beast-pod-2-10ml--extreme-mint-iced.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-level-x-g2-flavour-beast-pod-2-10ml-extreme-mint-iced-1pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855553037/6088213573.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vape-pods-relx-infinity-pro",
+      "category": "vape-pods",
+      "name": "RELX Infinity Pro",
+      "size": null,
+      "pack": "3pk",
+      "currency": "CAD",
+      "priceRange": {
+        "min": 19.99,
+        "max": 19.99
+      },
+      "image": "/products/vape-pods/relx-infinity-pro--banana-freeze.jpg",
+      "description": "Chrysanthemum Ice Tea by RELX Infinity Pro consists of vape pods that include the flavors of Chrysanthemum Tea and Mint. Each package contains three pods, with each pod holding 2 mL of liquid. This product is intended for adult users and should be used in accordance with applicable regulations.",
+      "flavors": [
+        {
+          "name": "Banana Freeze",
+          "slug": "banana-freeze",
+          "title": "RELX Infinity Pro - Banana Freeze (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 19.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": null,
+          "image": "/products/vape-pods/relx-infinity-pro--banana-freeze.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-relx-infinity-pro-banana-freeze-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855546666/6088082639.jpg"
+        },
+        {
+          "name": "Chrysanthemum Ice Tea",
+          "slug": "chrysanthemum-ice-tea",
+          "title": "RELX Infinity Pro - Chrysanthemum Ice Tea (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 19.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": "7494-RIPCIT3-18M-VAP - Base",
+          "image": "/products/vape-pods/relx-infinity-pro--chrysanthemum-ice-tea.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-relx-infinity-pro-chrysanthemum-ice-tea-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855546414/6088045437.jpg"
+        },
+        {
+          "name": "Grape Boom",
+          "slug": "grape-boom",
+          "title": "RELX Infinity Pro - Grape Boom (3pk)",
+          "size": null,
+          "pack": "3pk",
+          "price": 19.99,
+          "compareAtPrice": null,
+          "inStock": true,
+          "sku": null,
+          "image": "/products/vape-pods/relx-infinity-pro--grape-boom.jpg",
+          "sourceUrl": "https://www.lucky8vapes.com/products/vape-pods-relx-infinity-pro-grape-boom-3pk",
+          "remoteImage": "https://d2j6dbq0eux0bg.cloudfront.net/images/140217531/products/855548145/6088229619.jpg"
+        }
+      ]
+    }
+  ]
+}
