@@ -10,7 +10,7 @@ const staticExport = process.env.STATIC_EXPORT === "1";
 
 const modeConfig: NextConfig = staticExport
   ? { output: "export", trailingSlash: true, images: { unoptimized: true } }
-  : { cacheComponents: true, partialPrefetching: true };
+  : { cacheComponents: false, partialPrefetching: true };
 
 const nextConfig: NextConfig = {
   /* config options here */
