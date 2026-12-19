@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BRAND_LOGO, CATEGORY_LABELS, CATEGORY_ORDER, getSearchIndex } from "@/lib/catalog";
+import { CATEGORY_LABELS, CATEGORY_ORDER, getSearchIndex } from "@/lib/catalog";
 import { HeaderActions } from "@/components/layout/HeaderActions";
+import { BRAND_WORDMARK } from "@/lib/site";
 
 export function SiteHeader() {
   const searchIndex = getSearchIndex();
@@ -9,21 +10,20 @@ export function SiteHeader() {
   return (
     <header className="border-b border-obsidian-700 bg-obsidian text-alabaster">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4 sm:px-6 lg:h-[72px] lg:px-8">
-        <Link href="/" aria-label="Lucky 8 Vapes — home" className="focus-ring flex shrink-0 items-center gap-3 rounded-sm">
-          {/* 180×180 source rendered at 40px: crisp up to 4.5× DPR, never upscaled. */}
+        <Link
+          href="/"
+          aria-label="Lucky 8 Vapes — home"
+          className="focus-ring flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-sm"
+        >
           <Image
-            src={BRAND_LOGO}
-            alt=""
-            width={40}
-            height={40}
-            sizes="40px"
+            src={BRAND_WORDMARK.src}
+            alt="Lucky 8 Vapes"
+            width={BRAND_WORDMARK.width}
+            height={BRAND_WORDMARK.height}
+            sizes="(min-width: 1024px) 222px, (min-width: 640px) 200px, 155px"
             preload
-            className="h-9 w-9 object-contain lg:h-10 lg:w-10"
+            className="h-7 w-auto sm:h-9 lg:h-10"
           />
-          <span className="text-[15px] font-extrabold uppercase leading-none tracking-[0.2em] sm:text-base">
-            Lucky <span className="text-gold">8</span>
-            <span className="hidden sm:inline"> Vapes</span>
-          </span>
         </Link>
 
         <nav aria-label="Shop categories" className="hidden flex-1 lg:block">

@@ -2,6 +2,13 @@
 
 export const SITE_NAME = "Lucky 8 Vapes";
 
+/** Full logo (white lettering + gold 8, transparent) cropped tight; intrinsic pixel size. */
+export const BRAND_WORDMARK = {
+  src: "/brand/luckylogo-trim.png",
+  width: 1492,
+  height: 269,
+} as const;
+
 /** Mandatory Health Canada nicotine warning (verbatim). */
 export const HEALTH_WARNING =
   "WARNING: Vaping products contain nicotine, a highly addictive chemical.";

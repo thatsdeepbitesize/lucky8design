@@ -1,15 +1,21 @@
+import Image from "next/image";
 import Link from "next/link";
 import { CATEGORY_LABELS, CATEGORY_ORDER } from "@/lib/catalog-shared";
-import { HEALTH_WARNING, HEALTH_WARNING_SOURCE, MIN_AGE, STORES } from "@/lib/site";
+import { BRAND_WORDMARK, HEALTH_WARNING, HEALTH_WARNING_SOURCE, MIN_AGE, STORES } from "@/lib/site";
 
 export function SiteFooter() {
   return (
     <footer className="mt-auto bg-obsidian text-alabaster">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
-          <p className="text-lg font-extrabold uppercase tracking-[0.2em]">
-            Lucky <span className="text-gold">8</span> Vapes
-          </p>
+          <Image
+            src={BRAND_WORDMARK.src}
+            alt="Lucky 8 Vapes"
+            width={BRAND_WORDMARK.width}
+            height={BRAND_WORDMARK.height}
+            sizes="(min-width: 640px) 200px, 155px"
+            className="h-7 w-auto sm:h-9"
+          />
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-mist">
             Vancouver&apos;s trusted vape shop. Adults {MIN_AGE}+ only. Pick up in Richmond or Cambie, or get free
             shipping over <span className="price">$100</span>.
