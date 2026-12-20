@@ -22,7 +22,16 @@ export const STORAGE_KEYS = {
   ageOk: "l8_age_ok",
   cart: "l8_cart_v1",
   pickupStore: "l8_pickup_store",
+  account: "l8_account_v1",
 } as const;
+
+/** Public business contact details (not a member's personal email). */
+export const CONTACT_EMAIL = "info@lucky8vapes.com";
+export const INSTAGRAM_HANDLE = "@lucky8vapes";
+export const INSTAGRAM_URL = "https://instagram.com/lucky8vapes";
+
+/** Placeholder identity for the simulated staging account. Never a real address. */
+export const DEMO_MEMBER_EMAIL = "member@lucky8vapes.com";
 
 /** Age confirmation lifetime (30 days). */
 export const AGE_OK_TTL_MS = 30 * 24 * 60 * 60 * 1000;

@@ -76,6 +76,33 @@ body {
   }
 }
 
+/* FAQ accordion: animate native <details> height where supported
+   (::details-content + interpolate-size); elsewhere it simply opens. */
+:root {
+  interpolate-size: allow-keywords;
+}
+
+.faq-item::details-content {
+  block-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition:
+    block-size 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 200ms ease-out,
+    content-visibility 220ms allow-discrete;
+}
+
+.faq-item[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item::details-content {
+    transition-duration: 1ms;
+  }
+}
+
 /* Age gate: server-rendered visible; inline head script sets data-age-ok
    before first paint for returning visitors, so it never flashes. */
 html[data-age-ok] [data-age-gate] {

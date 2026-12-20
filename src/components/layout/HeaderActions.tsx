@@ -1,14 +1,16 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useEffect } from "react";
 import { useCart } from "@/context/CartContext";
+import { useUi } from "@/context/UiContext";
 import type { SearchEntry } from "@/lib/catalog-shared";
 import { PickupSelector } from "@/components/layout/PickupSelector";
 import { SearchDialog } from "@/components/layout/SearchDialog";
 
 export function HeaderActions({ searchIndex }: { searchIndex: SearchEntry[] }) {
   const { itemCount, hydrated, openCart } = useCart();
-  const [searchOpen, setSearchOpen] = useState(false);
+  const { searchOpen, openSearch, closeSearch } = useUi();
 
   // "/" or Ctrl/⌘+K opens search (ignored while typing in a field).
   useEffect(() => {
@@ -18,39 +20,50 @@ export function HeaderActions({ searchIndex }: { searchIndex: SearchEntry[] }) {
       if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) {
         if (document.documentElement.hasAttribute("data-scroll-lock")) return; // another modal open
         e.preventDefault();
-        setSearchOpen(true);
+        openSearch();
       }
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
-  }, []);
+  }, [openSearch]);
 
   return (
     <div className="flex items-center gap-1 sm:gap-2">
       <button
         type="button"
-        onClick={() => setSearchOpen(true)}
+        onClick={openSearch}
         aria-label="Search products"
         aria-keyshortcuts="/ Control+K Meta+K"
-        className="focus-ring flex items-center gap-3 rounded-sm px-2 py-2 text-mist hover:text-alabaster md:min-w-56 md:border md:border-obsidian-700 md:px-3 md:hover:border-mist"
+        className="focus-ring hidden items-center gap-3 rounded-sm border border-obsidian-700 px-3 py-2 text-mist hover:border-mist hover:text-alabaster lg:flex lg:min-w-56"
       >
-        <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 md:h-4 md:w-4" fill="none" stroke="currentColor" strokeWidth="2">
+        <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
           <circle cx="11" cy="11" r="7" />
           <path d="m20 20-3.5-3.5" />
         </svg>
-        <span className="hidden text-sm md:inline">Search products</span>
-        <kbd className="ml-auto hidden rounded-sm border border-obsidian-700 px-1.5 text-[10px] font-semibold md:inline">/</kbd>
+        <span className="text-sm">Search products</span>
+        <kbd className="ml-auto rounded-sm border border-obsidian-700 px-1.5 text-[10px] font-semibold">/</kbd>
       </button>
 
       <div className="hidden sm:block">
         <PickupSelector />
       </div>
 
+      <Link
+        href="/account"
+        aria-label="Account"
+        className="focus-ring hidden rounded-sm p-2 text-alabaster hover:text-gold lg:block"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21a8 8 0 0 1 16 0" />
+        </svg>
+      </Link>
+
       <button
         type="button"
         onClick={openCart}
         aria-label={hydrated ? `Open cart, ${itemCount} item${itemCount === 1 ? "" : "s"}` : "Open cart"}
-        className="focus-ring relative rounded-sm p-2 text-alabaster hover:text-gold"
+        className="focus-ring relative hidden rounded-sm p-2 text-alabaster hover:text-gold lg:block"
       >
         <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8">
           <path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 8Z" />
@@ -63,7 +76,7 @@ export function HeaderActions({ searchIndex }: { searchIndex: SearchEntry[] }) {
         ) : null}
       </button>
 
-      {searchOpen ? <SearchDialog entries={searchIndex} onClose={() => setSearchOpen(false)} /> : null}
+      {searchOpen ? <SearchDialog entries={searchIndex} onClose={closeSearch} /> : null}
     </div>
   );
 }

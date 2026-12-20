@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getCatalog, getCategories, getFeaturedProducts } from "@/lib/catalog";
 import { CategoryShowcase } from "@/components/home/CategoryShowcase";
+import { FaqSection } from "@/components/home/FaqSection";
 import { PickupStrip } from "@/components/home/PickupStrip";
 import { StoreLocations } from "@/components/home/StoreLocations";
 import { ProductCard } from "@/components/product/ProductCard";
@@ -59,6 +60,8 @@ export default function Home() {
           ))}
         </ul>
       </section>
+
+      <FaqSection />
 
       <StoreLocations />
     </>

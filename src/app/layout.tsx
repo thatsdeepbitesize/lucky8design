@@ -7,6 +7,8 @@ import { ComplianceBar } from "@/components/layout/ComplianceBar";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { CartDrawer } from "@/components/cart/CartDrawer";
+import { MobileDock } from "@/components/layout/MobileDock";
+import { UiProvider } from "@/context/UiContext";
 import { AGE_GATE_BOOT_SCRIPT, SITE_NAME } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -25,6 +27,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#11121B",
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -42,16 +45,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <CartProvider>
-          <div className="sticky top-0 z-40">
-            <ComplianceBar />
-            <SiteHeader />
-          </div>
-          <main id="main" className="flex-1">
-            {children}
-          </main>
-          <SiteFooter />
-          <CartDrawer />
-          <AgeGate />
+          <UiProvider>
+            <div className="sticky top-0 z-40">
+              <ComplianceBar />
+              <SiteHeader />
+            </div>
+            <main id="main" className="flex-1">
+              {children}
+            </main>
+            <SiteFooter />
+            <MobileDock />
+            <CartDrawer />
+            <AgeGate />
+          </UiProvider>
         </CartProvider>
       </body>
     </html>

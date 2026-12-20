@@ -5,7 +5,7 @@ import { BRAND_WORDMARK, HEALTH_WARNING, HEALTH_WARNING_SOURCE, MIN_AGE, STORES 
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto bg-obsidian text-alabaster">
+    <footer className="mt-auto bg-obsidian pb-[calc(5.5rem+env(safe-area-inset-bottom))] text-alabaster lg:pb-0">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
           <Image
