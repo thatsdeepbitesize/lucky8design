@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef } from "react";
 import { useCart } from "@/context/CartContext";
 import { formatCAD } from "@/lib/catalog-shared";
@@ -80,14 +81,13 @@ export function CartDrawer() {
               <p className="mt-1 text-xs text-mist">
                 Taxes calculated at checkout. Pickup: {store.name}, {store.address}.
               </p>
-              <button
-                type="button"
-                disabled
-                title="Checkout is not available in this prototype"
-                className="mt-4 w-full cursor-not-allowed rounded-sm bg-gold px-5 py-3.5 text-sm font-bold uppercase tracking-wider text-obsidian opacity-60"
+              <Link
+                href="/checkout"
+                onClick={closeCart}
+                className="focus-ring mt-4 block w-full rounded-sm bg-gold px-5 py-3.5 text-center text-sm font-bold uppercase tracking-wider text-obsidian transition-colors hover:bg-gold-600"
               >
-                Checkout · Coming soon
-              </button>
+                Checkout
+              </Link>
             </footer>
           </>
         )}

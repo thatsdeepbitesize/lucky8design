@@ -1,28 +1,35 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState, type ChangeEvent, type ReactNode } from "react";
+import { useCart } from "@/context/CartContext";
+import { formatCAD } from "@/lib/catalog-shared";
+import { ProductImage } from "@/components/product/ProductImage";
 
-const SUBTOTAL = 32.99;
-const TAX = 14.99;
+/**
+ * Placeholder estimate: 5% GST + 20% BC vapour products tax, applied to the
+ * merchandise subtotal. Replace with the real tax engine when payments go live.
+ */
+const TAX_RATE = 0.25;
 
 const SHIPPING_OPTIONS = [
   {
     id: "local",
     name: "Local Delivery (Richmond)",
     desc: "Same-day before 4 PM cutoff; next business day after or on holidays.",
-    cost: 10,
+    cost: 1000,
   },
   {
     id: "standard",
     name: "Standard Shipping (BC & Canada)",
     desc: "Orders after 4 PM or holidays may ship next business day.",
-    cost: 15,
+    cost: 1500,
   },
   {
     id: "express",
     name: "Express Postal + Signature",
     desc: "Required on first-time orders; signature required on arrival.",
-    cost: 19.99,
+    cost: 1999,
   },
 ] as const;
 
@@ -59,7 +66,8 @@ const FIELD_IDS: Record<FieldKey, string> = {
   age: "age-confirm",
 };
 
-const money = (n: number) => `$${n.toFixed(2)}`;
+/** All amounts are integer cents; formatted as CAD for display. */
+const money = formatCAD;
 
 const inputClass =
   "w-full rounded-lg border border-line bg-white px-3 py-2.5 text-[13px] text-ink transition-colors placeholder:text-mist focus:border-ink focus:outline-none focus:ring-4 focus:ring-ink/5 read-only:bg-paper read-only:font-semibold read-only:text-muted";
@@ -88,6 +96,7 @@ function Field({
 }
 
 export function CheckoutForm() {
+  const { lines, itemCount, subtotalCents, hydrated, clear } = useCart();
   const [summaryOpen, setSummaryOpen] = useState(true);
   const [pickup, setPickup] = useState(false);
   const [shipId, setShipId] = useState<(typeof SHIPPING_OPTIONS)[number]["id"]>("local");
@@ -112,7 +121,8 @@ export function CheckoutForm() {
   const ship = SHIPPING_OPTIONS.find((o) => o.id === shipId) ?? SHIPPING_OPTIONS[0];
   const store = STORES.find((s) => s.id === storeId) ?? STORES[0];
   const shipCost = pickup ? 0 : ship.cost;
-  const total = SUBTOTAL + shipCost + TAX;
+  const taxCents = Math.round(subtotalCents * TAX_RATE);
+  const total = subtotalCents + shipCost + taxCents;
   const totalLabel = `${money(total)} CAD`;
   const busy = status.kind === "busy";
 
@@ -172,6 +182,9 @@ export function CheckoutForm() {
     const last4 = digits.length >= 4 ? digits.slice(-4) : "4242";
     const provinceName = PROVINCES.find((p) => p.code === province)?.name ?? province;
     return [
+      `${itemCount} ${itemCount === 1 ? "item" : "items"}: ${lines
+        .map((l) => `${l.name} — ${l.flavorName} × ${l.qty}`)
+        .join("; ")}`,
       method === "Apple Pay"
         ? "Method: Apple Pay (simulated)"
         : `Card ending in ${last4} (simulated — Moneris sandbox not yet connected)`,
@@ -182,7 +195,7 @@ export function CheckoutForm() {
   };
 
   const pay = (method: PayMethod) => {
-    if (busy) return;
+    if (busy || lines.length === 0) return;
     clearTimers();
     if (!validate(method)) return;
 
@@ -202,13 +215,12 @@ export function CheckoutForm() {
           }),
         850,
       ),
-      setTimeout(() => setStatus({ kind: "done", lines: buildReceipt(method) }), 1750),
+      setTimeout(() => {
+        // Simulated approval: build the receipt from the live cart, then empty it.
+        setStatus({ kind: "done", lines: buildReceipt(method) });
+        clear();
+      }, 1750),
     );
-  };
-
-  const reset = () => {
-    clearTimers();
-    setStatus({ kind: "idle" });
   };
 
   const onCardNumber = (e: ChangeEvent<HTMLInputElement>) => {
@@ -228,6 +240,57 @@ export function CheckoutForm() {
       active ? "border-ink bg-white text-ink ring-1 ring-ink" : "border-line bg-paper text-muted hover:text-ink"
     }`;
 
+  // Simulated approval: the cart is already cleared, so show the receipt on its own.
+  if (status.kind === "done") {
+    return (
+      <section
+        aria-live="polite"
+        className="mx-auto max-w-xl rounded-2xl border border-[#b7e4c7] bg-[#f0fdf4] p-6 text-[#14532d]"
+      >
+        <h2 className="text-lg font-extrabold">Order Confirmed (Simulated) — Stayed on lucky8vapes.com</h2>
+        <p className="mt-1 text-xs font-semibold text-[#166534]">No real charge was made.</p>
+        <div className="mt-4 space-y-1 text-[13px] text-[#166534]">
+          {status.lines.map((line) => (
+            <div key={line}>{line}</div>
+          ))}
+        </div>
+        <Link
+          href="/"
+          className="focus-ring mt-6 inline-block rounded-sm bg-gold px-5 py-3 text-sm font-bold uppercase tracking-wider text-obsidian hover:bg-gold-600"
+        >
+          Continue shopping
+        </Link>
+      </section>
+    );
+  }
+
+  // Wait for the persisted cart to load so we never flash "empty" on refresh.
+  if (!hydrated) {
+    return (
+      <div role="status" className="py-24 text-center text-sm text-muted">
+        Loading your cart…
+      </div>
+    );
+  }
+
+  if (lines.length === 0) {
+    return (
+      <section className="mx-auto max-w-md rounded-2xl border border-line bg-white p-8 text-center shadow-sm">
+        <span aria-hidden="true" className="text-5xl font-extrabold italic text-obsidian">
+          8
+        </span>
+        <h2 className="mt-3 text-lg font-extrabold text-ink">Your cart is empty</h2>
+        <p className="mt-1 text-sm text-muted">Add something to your cart and it will show up here.</p>
+        <Link
+          href="/shop/disposables"
+          className="focus-ring mt-6 inline-block rounded-sm bg-gold px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-obsidian hover:bg-gold-600"
+        >
+          Back to the shop
+        </Link>
+      </section>
+    );
+  }
+
   return (
     <div className="grid gap-4 lg:grid-cols-[1.25fr_0.85fr] lg:items-start lg:gap-6">
       <aside className="flex flex-col gap-3 lg:sticky lg:top-40 lg:order-2">
@@ -245,7 +308,7 @@ export function CheckoutForm() {
                 <line x1="3" y1="6" x2="21" y2="6" />
                 <path d="M16 10a4 4 0 0 1-8 0" />
               </svg>
-              Order Summary (1)
+              Order Summary ({itemCount})
             </span>
             <span className="price">{totalLabel}</span>
           </button>
@@ -253,21 +316,34 @@ export function CheckoutForm() {
             id="summary-content"
             className={`flex-col gap-2.5 border-t border-line px-4 pb-4 pt-3.5 lg:flex ${summaryOpen ? "flex" : "hidden"}`}
           >
-            <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-3">
-                <div className="flex size-[46px] shrink-0 items-center justify-center rounded-[10px] border border-line bg-gradient-to-br from-obsidian-800 to-obsidian-700 text-[10px] font-extrabold tracking-wider text-gold">
-                  25K
-                </div>
-                <div>
-                  <div className="text-[13px] font-bold leading-snug">ALLO Ultra 25K — Blue Raspberry</div>
-                  <div className="mt-0.5 text-[11.5px] text-muted">20mg · Qty 1</div>
-                </div>
-              </div>
-              <div className="price text-[13px] font-bold">{money(SUBTOTAL)}</div>
-            </div>
-            <div className="flex justify-between text-[12.5px] text-muted">
+            <ul className="flex flex-col gap-3">
+              {lines.map((line) => (
+                <li key={line.key} className="flex items-center justify-between gap-3">
+                  <div className="flex min-w-0 items-center gap-3">
+                    <ProductImage
+                      src={line.image}
+                      alt={`${line.name} — ${line.flavorName}`}
+                      category={line.category}
+                      sizes="46px"
+                      compact
+                      className="size-[46px] shrink-0 rounded-[10px] border border-line"
+                    />
+                    <div className="min-w-0">
+                      <div className="truncate text-[13px] font-bold leading-snug">{line.name}</div>
+                      <div className="mt-0.5 truncate text-[11.5px] text-muted">
+                        {line.flavorName} · Qty {line.qty}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="price shrink-0 text-[13px] font-bold">
+                    {money(line.unitPriceCents * line.qty)}
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <div className="flex justify-between border-t border-line pt-2.5 text-[12.5px] text-muted">
               <span>Subtotal</span>
-              <span className="price">{money(SUBTOTAL)}</span>
+              <span className="price">{money(subtotalCents)}</span>
             </div>
             <div className="flex justify-between text-[12.5px] text-muted">
               <span>Delivery / Shipping</span>
@@ -275,7 +351,7 @@ export function CheckoutForm() {
             </div>
             <div className="flex justify-between text-[12.5px] text-muted">
               <span>Taxes (GST + BC Vapour)</span>
-              <span className="price">{money(TAX)}</span>
+              <span className="price">{money(taxCents)}</span>
             </div>
             <div className="flex items-baseline justify-between border-t border-line pt-2.5 text-[15px] font-extrabold text-ink">
               <span>Total</span>
@@ -514,25 +590,6 @@ export function CheckoutForm() {
                   )}
                   <span>{status.text}</span>
                 </div>
-              </div>
-            )}
-            {status.kind === "done" && (
-              <div className="mt-3 rounded-xl border border-[#b7e4c7] bg-[#f0fdf4] p-3.5 text-[12.5px] leading-normal text-[#14532d]">
-                <div className="mb-1 text-[13.5px] font-extrabold">
-                  Order Confirmed (Simulated) — Stayed on lucky8vapes.com
-                </div>
-                <div className="space-y-0.5 text-xs text-[#166534]">
-                  {status.lines.map((line) => (
-                    <div key={line}>{line}</div>
-                  ))}
-                </div>
-                <button
-                  type="button"
-                  onClick={reset}
-                  className="focus-ring mt-2.5 rounded-lg border border-[#86efac] bg-white px-2.5 py-1.5 text-[11.5px] font-bold text-[#14532d]"
-                >
-                  Reset Demo Checkout
-                </button>
               </div>
             )}
           </div>
